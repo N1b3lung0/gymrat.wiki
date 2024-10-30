@@ -1,14 +1,14 @@
 Welcome to the gymrat wiki!
 
-`public enum Routine {`
-	`PUSH("push - empuje"),`
-	`PULL("pull - jalar"),`
-	`LEG("leg - piernas - tren inferior"),`
-	`FULLBODY("fullbody - cuerpo completo"),`
-	`UPPERBODY("upperbody - tren superior"),`
-	`ARMS("arms - brazos"),`
-	`SHOULDERS("shoulders - hombros")`
-`}`
+`public enum Routine {
+	PUSH("push - empuje"),
+	PULL("pull - jalar"),
+	LEG("leg - piernas - tren inferior"),
+	FULLBODY("fullbody - cuerpo completo"),
+	UPPERBODY("upperbody - tren superior"),
+	ARMS("arms - brazos"),
+	SHOULDERS("shoulders - hombros")
+}`
 
 `public enum Muscle {`
 	`CHEST("chest - pecho"),`
